@@ -204,12 +204,12 @@ data:
   timestamp: '2026-09-13 17:15:27+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/push_relabel_test.nim
-  - verify/AI/push_relabel_test.nim
-  - verify/graph/push_relabel_bipartitematching_test.nim
-  - verify/graph/push_relabel_bipartitematching_test.nim
   - verify/graph/push_relabel_test.nim
   - verify/graph/push_relabel_test.nim
+  - verify/graph/push_relabel_bipartitematching_test.nim
+  - verify/graph/push_relabel_bipartitematching_test.nim
+  - verify/AI/push_relabel_test.nim
+  - verify/AI/push_relabel_test.nim
 documentation_of: cplib/graph/push_relabel.nim
 layout: document
 redirect_from:

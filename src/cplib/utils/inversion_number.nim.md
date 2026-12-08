@@ -51,20 +51,20 @@ data:
     \ seg.get(pos+1..<c.len)\n            seg[pos] = seg[pos] + 1\n        return\
     \ ans\n"
   dependsOn:
-  - cplib/collections/segtree.nim
+  - cplib/utils/backwards_index.nim
   - cplib/utils/backwards_index.nim
   - cplib/collections/segtree.nim
-  - cplib/utils/backwards_index.nim
+  - cplib/collections/segtree.nim
   isVerificationFile: false
   path: cplib/utils/inversion_number.nim
   requiredBy: []
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/inversion_number_test.nim
-  - verify/AI/inversion_number_test.nim
   - verify/utils/inversion_number_test.nim
   - verify/utils/inversion_number_test.nim
+  - verify/AI/inversion_number_test.nim
+  - verify/AI/inversion_number_test.nim
 documentation_of: cplib/utils/inversion_number.nim
 layout: document
 redirect_from:

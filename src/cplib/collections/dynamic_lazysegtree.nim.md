@@ -235,10 +235,10 @@ data:
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/dynamic_lazysegtree_test.nim
-  - verify/AI/dynamic_lazysegtree_test.nim
   - verify/collections/lazysegtree/dynamic_rangeaffinerangesum_test.nim
   - verify/collections/lazysegtree/dynamic_rangeaffinerangesum_test.nim
+  - verify/AI/dynamic_lazysegtree_test.nim
+  - verify/AI/dynamic_lazysegtree_test.nim
 documentation_of: cplib/collections/dynamic_lazysegtree.nim
 layout: document
 redirect_from:

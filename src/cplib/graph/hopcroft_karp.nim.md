@@ -167,10 +167,10 @@ data:
   timestamp: '2026-09-13 17:15:27+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/hopcroft_karp_test.nim
-  - verify/AI/hopcroft_karp_test.nim
   - verify/graph/hopcroft_karp_test.nim
   - verify/graph/hopcroft_karp_test.nim
+  - verify/AI/hopcroft_karp_test.nim
+  - verify/AI/hopcroft_karp_test.nim
 documentation_of: cplib/graph/hopcroft_karp.nim
 layout: document
 redirect_from:

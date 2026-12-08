@@ -111,16 +111,16 @@ data:
   timestamp: '2026-10-06 00:15:45+00:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/SWAG_test.nim
-  - verify/AI/SWAG_test.nim
-  - verify/AI/SWAG_newswagwith_test.nim
-  - verify/AI/SWAG_newswagwith_test.nim
-  - verify/collections/SWAG_test.nim
-  - verify/collections/SWAG_test.nim
   - verify/utils/backwards_index_collections_test.nim
   - verify/utils/backwards_index_collections_test.nim
+  - verify/collections/SWAG_test.nim
+  - verify/collections/SWAG_test.nim
   - verify/tree/auxiliaryweightedtree_test.nim
   - verify/tree/auxiliaryweightedtree_test.nim
+  - verify/AI/SWAG_newswagwith_test.nim
+  - verify/AI/SWAG_newswagwith_test.nim
+  - verify/AI/SWAG_test.nim
+  - verify/AI/SWAG_test.nim
 documentation_of: cplib/collections/SWAG.nim
 layout: document
 redirect_from:

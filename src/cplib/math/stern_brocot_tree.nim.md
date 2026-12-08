@@ -267,20 +267,20 @@ data:
   dependsOn:
   - cplib/math/fractions.nim
   - cplib/graph/graph.nim
-  - cplib/math/fractions.nim
   - cplib/graph/graph.nim
+  - cplib/math/fractions.nim
   isVerificationFile: false
   path: cplib/math/stern_brocot_tree.nim
   requiredBy: []
   timestamp: '2026-10-27 08:51:05+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - verify/math/stern_brocot_tree_random_test.nim
+  - verify/math/stern_brocot_tree_random_test.nim
   - verify/math/stern_brocot_tree_bounds_test.nim
   - verify/math/stern_brocot_tree_bounds_test.nim
   - verify/math/stern_brocot_tree_rational_approximation_test.nim
   - verify/math/stern_brocot_tree_rational_approximation_test.nim
-  - verify/math/stern_brocot_tree_random_test.nim
-  - verify/math/stern_brocot_tree_random_test.nim
 documentation_of: cplib/math/stern_brocot_tree.nim
 layout: document
 redirect_from:

@@ -67,12 +67,12 @@ data:
   verifiedWith:
   - verify/set_power_series/set_power_series_regression_test.nim
   - verify/set_power_series/set_power_series_regression_test.nim
-  - verify/AI/xor_convolution_test.nim
-  - verify/AI/xor_convolution_test.nim
   - verify/convolution/xor_convolution_test.nim
   - verify/convolution/xor_convolution_test.nim
   - verify/convolution/xor_convolution_boundary_test.nim
   - verify/convolution/xor_convolution_boundary_test.nim
+  - verify/AI/xor_convolution_test.nim
+  - verify/AI/xor_convolution_test.nim
 documentation_of: cplib/convolution/xor_convolution.nim
 layout: document
 redirect_from:

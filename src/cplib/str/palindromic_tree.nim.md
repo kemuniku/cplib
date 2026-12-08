@@ -255,14 +255,14 @@ data:
   timestamp: '2026-10-01 03:07:49+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/str/palindromic_tree_test.nim
-  - verify/str/palindromic_tree_test.nim
   - verify/str/palindromic_tree_eertree_test.nim
   - verify/str/palindromic_tree_eertree_test.nim
-  - verify/str/palindromic_tree_append_test.nim
-  - verify/str/palindromic_tree_append_test.nim
+  - verify/str/palindromic_tree_test.nim
+  - verify/str/palindromic_tree_test.nim
   - verify/str/palindromic_tree_series_link_test.nim
   - verify/str/palindromic_tree_series_link_test.nim
+  - verify/str/palindromic_tree_append_test.nim
+  - verify/str/palindromic_tree_append_test.nim
   - verify/AI/palindromic_tree_test.nim
   - verify/AI/palindromic_tree_test.nim
 documentation_of: cplib/str/palindromic_tree.nim

@@ -59,8 +59,8 @@ data:
     \u307E\u3059\u3002\n        result = initTwoEdgeConnectedComponents(initLowLink(g))\n"
   dependsOn:
   - cplib/graph/graph.nim
-  - cplib/graph/lowlink.nim
   - cplib/graph/graph.nim
+  - cplib/graph/lowlink.nim
   - cplib/graph/lowlink.nim
   isVerificationFile: false
   path: cplib/graph/two_edge_connected_components.nim
@@ -68,10 +68,10 @@ data:
   timestamp: '2026-10-27 08:51:05+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/lowlink_test.nim
-  - verify/AI/lowlink_test.nim
   - verify/graph/two_edge_connected_components_test.nim
   - verify/graph/two_edge_connected_components_test.nim
+  - verify/AI/lowlink_test.nim
+  - verify/AI/lowlink_test.nim
 documentation_of: cplib/graph/two_edge_connected_components.nim
 layout: document
 redirect_from:

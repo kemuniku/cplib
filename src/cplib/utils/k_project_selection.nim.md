@@ -180,19 +180,19 @@ data:
     \ t in 1..<k:\n                if answer.assignment[opt.kpsGe(i, t)]: inc result.assignment[i]\n"
   dependsOn:
   - cplib/utils/project_selection.nim
-  - cplib/graph/maxflow.nim
-  - cplib/graph/maxflow.nim
   - cplib/utils/project_selection.nim
+  - cplib/graph/maxflow.nim
+  - cplib/graph/maxflow.nim
   isVerificationFile: false
   path: cplib/utils/k_project_selection.nim
   requiredBy: []
   timestamp: '2026-09-14 12:19:06+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/k_project_selection_test.nim
-  - verify/AI/k_project_selection_test.nim
   - verify/utils/k_project_selection_abc326g_test.nim
   - verify/utils/k_project_selection_abc326g_test.nim
+  - verify/AI/k_project_selection_test.nim
+  - verify/AI/k_project_selection_test.nim
 documentation_of: cplib/utils/k_project_selection.nim
 layout: document
 redirect_from:

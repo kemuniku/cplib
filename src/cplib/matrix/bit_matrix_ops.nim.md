@@ -170,28 +170,28 @@ data:
   timestamp: '2026-09-13 17:15:27+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/static_matrix_mod2_test.nim
-  - verify/AI/static_matrix_mod2_test.nim
-  - verify/matrix/matrix_rank_mod_2_static_test.nim
-  - verify/matrix/matrix_rank_mod_2_static_test.nim
-  - verify/matrix/matrix_rank_mod_2_test.nim
-  - verify/matrix/matrix_rank_mod_2_test.nim
-  - verify/matrix/matrix_product_mod_2_test.nim
-  - verify/matrix/matrix_product_mod_2_test.nim
   - verify/matrix/matrix_mod2_rank_unit_test.nim
   - verify/matrix/matrix_mod2_rank_unit_test.nim
-  - verify/matrix/matrix_det_mod_2_static_test.nim
-  - verify/matrix/matrix_det_mod_2_static_test.nim
-  - verify/matrix/matrix_det_mod_2_test.nim
-  - verify/matrix/matrix_det_mod_2_test.nim
   - verify/matrix/matrix_mod2_field_algorithms_unit_test.nim
   - verify/matrix/matrix_mod2_field_algorithms_unit_test.nim
-  - verify/matrix/matrix_product_mod_2_static_test.nim
-  - verify/matrix/matrix_product_mod_2_static_test.nim
+  - verify/matrix/matrix_det_mod_2_test.nim
+  - verify/matrix/matrix_det_mod_2_test.nim
+  - verify/matrix/matrix_product_mod_2_test.nim
+  - verify/matrix/matrix_product_mod_2_test.nim
   - verify/matrix/inverse_matrix_mod_2_test.nim
   - verify/matrix/inverse_matrix_mod_2_test.nim
+  - verify/matrix/matrix_rank_mod_2_test.nim
+  - verify/matrix/matrix_rank_mod_2_test.nim
+  - verify/matrix/matrix_rank_mod_2_static_test.nim
+  - verify/matrix/matrix_rank_mod_2_static_test.nim
+  - verify/matrix/matrix_product_mod_2_static_test.nim
+  - verify/matrix/matrix_product_mod_2_static_test.nim
   - verify/matrix/inverse_matrix_mod_2_static_test.nim
   - verify/matrix/inverse_matrix_mod_2_static_test.nim
+  - verify/matrix/matrix_det_mod_2_static_test.nim
+  - verify/matrix/matrix_det_mod_2_static_test.nim
+  - verify/AI/static_matrix_mod2_test.nim
+  - verify/AI/static_matrix_mod2_test.nim
 documentation_of: cplib/matrix/bit_matrix_ops.nim
 layout: document
 redirect_from:

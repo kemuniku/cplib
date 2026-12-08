@@ -115,18 +115,18 @@ data:
   dependsOn:
   - cplib/collections/bitvector.nim
   - cplib/collections/waveletmatrix.nim
-  - cplib/collections/waveletmatrix.nim
   - cplib/collections/bitvector.nim
+  - cplib/collections/waveletmatrix.nim
   isVerificationFile: false
   path: cplib/collections/static_range_distinct.nim
   requiredBy: []
   timestamp: '2026-10-25 20:56:05+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/static_range_distinct_test.nim
-  - verify/AI/static_range_distinct_test.nim
   - verify/collections/static_range_distinct_test.nim
   - verify/collections/static_range_distinct_test.nim
+  - verify/AI/static_range_distinct_test.nim
+  - verify/AI/static_range_distinct_test.nim
 documentation_of: cplib/collections/static_range_distinct.nim
 layout: document
 redirect_from:

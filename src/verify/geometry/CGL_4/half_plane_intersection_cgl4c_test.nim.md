@@ -50,10 +50,10 @@ data:
   dependsOn:
   - cplib/geometry/base.nim
   - cplib/math/fractions.nim
-  - cplib/geometry/base.nim
   - cplib/math/fractions.nim
   - cplib/geometry/half_plane_intersection.nim
   - cplib/geometry/half_plane_intersection.nim
+  - cplib/geometry/base.nim
   isVerificationFile: true
   path: verify/geometry/CGL_4/half_plane_intersection_cgl4c_test.nim
   requiredBy: []

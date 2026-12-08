@@ -180,10 +180,10 @@ data:
   timestamp: '2026-10-05 12:14:47+00:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/implicit_dijkstra_test.nim
-  - verify/AI/implicit_dijkstra_test.nim
   - verify/utils/implicit_dijkstra_shortest_path_test.nim
   - verify/utils/implicit_dijkstra_shortest_path_test.nim
+  - verify/AI/implicit_dijkstra_test.nim
+  - verify/AI/implicit_dijkstra_test.nim
 documentation_of: cplib/utils/implicit_dijkstra.nim
 layout: document
 redirect_from:

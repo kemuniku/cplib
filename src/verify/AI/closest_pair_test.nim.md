@@ -131,8 +131,8 @@ data:
   dependsOn:
   - cplib/geometry/closest_pair.nim
   - cplib/geometry/base.nim
-  - cplib/geometry/base.nim
   - cplib/geometry/closest_pair.nim
+  - cplib/geometry/base.nim
   isVerificationFile: true
   path: verify/AI/closest_pair_test.nim
   requiredBy: []

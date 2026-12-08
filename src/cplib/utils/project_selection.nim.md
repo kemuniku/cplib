@@ -185,12 +185,12 @@ data:
   timestamp: '2026-09-14 12:19:06+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/project_selection_test.nim
-  - verify/AI/project_selection_test.nim
-  - verify/AI/k_project_selection_test.nim
-  - verify/AI/k_project_selection_test.nim
   - verify/utils/k_project_selection_abc326g_test.nim
   - verify/utils/k_project_selection_abc326g_test.nim
+  - verify/AI/k_project_selection_test.nim
+  - verify/AI/k_project_selection_test.nim
+  - verify/AI/project_selection_test.nim
+  - verify/AI/project_selection_test.nim
 documentation_of: cplib/utils/project_selection.nim
 layout: document
 redirect_from:

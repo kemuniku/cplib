@@ -526,6 +526,9 @@ data:
       path: cplib/graph/hopcroft_karp.nim
       title: cplib/graph/hopcroft_karp.nim
     - icon: ':heavy_check_mark:'
+      path: cplib/graph/hungarian.nim
+      title: cplib/graph/hungarian.nim
+    - icon: ':heavy_check_mark:'
       path: cplib/graph/k_shortest_walk.nim
       title: cplib/graph/k_shortest_walk.nim
     - icon: ':heavy_check_mark:'
@@ -1957,6 +1960,15 @@ data:
       path: verify/AI/hopcroft_karp_test.nim
       title: verify/AI/hopcroft_karp_test.nim
     - icon: ':heavy_check_mark:'
+      path: verify/AI/hungarian_simd_boundaries_test.nim
+      title: verify/AI/hungarian_simd_boundaries_test.nim
+    - icon: ':heavy_check_mark:'
+      path: verify/AI/hungarian_simd_test.nim
+      title: verify/AI/hungarian_simd_test.nim
+    - icon: ':heavy_check_mark:'
+      path: verify/AI/hungarian_test.nim
+      title: verify/AI/hungarian_test.nim
+    - icon: ':heavy_check_mark:'
       path: verify/AI/imos2d_test.nim
       title: verify/AI/imos2d_test.nim
     - icon: ':heavy_check_mark:'
@@ -3040,6 +3052,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: verify/graph/hopcroft_karp_test.nim
       title: verify/graph/hopcroft_karp_test.nim
+    - icon: ':heavy_check_mark:'
+      path: verify/graph/hungarian_assignment_test.nim
+      title: verify/graph/hungarian_assignment_test.nim
     - icon: ':heavy_check_mark:'
       path: verify/graph/lowlink_articulation_test.nim
       title: verify/graph/lowlink_articulation_test.nim

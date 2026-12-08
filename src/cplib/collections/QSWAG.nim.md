@@ -80,12 +80,12 @@ data:
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/QSWAG_test.nim
-  - verify/AI/QSWAG_test.nim
-  - verify/collections/QSWAG_test.nim
-  - verify/collections/QSWAG_test.nim
   - verify/utils/backwards_index_collections_test.nim
   - verify/utils/backwards_index_collections_test.nim
+  - verify/collections/QSWAG_test.nim
+  - verify/collections/QSWAG_test.nim
+  - verify/AI/QSWAG_test.nim
+  - verify/AI/QSWAG_test.nim
 documentation_of: cplib/collections/QSWAG.nim
 layout: document
 redirect_from:

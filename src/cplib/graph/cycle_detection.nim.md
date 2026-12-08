@@ -96,12 +96,12 @@ data:
   timestamp: '2026-10-27 08:51:05+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/cycle_detection_test.nim
-  - verify/AI/cycle_detection_test.nim
   - verify/graph/cycle_detection_undirected_test.nim
   - verify/graph/cycle_detection_undirected_test.nim
   - verify/graph/cycle_detection_test.nim
   - verify/graph/cycle_detection_test.nim
+  - verify/AI/cycle_detection_test.nim
+  - verify/AI/cycle_detection_test.nim
 documentation_of: cplib/graph/cycle_detection.nim
 layout: document
 redirect_from:

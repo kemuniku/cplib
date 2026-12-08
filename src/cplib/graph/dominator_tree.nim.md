@@ -96,10 +96,10 @@ data:
   timestamp: '2026-10-27 08:51:05+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/dominator_tree_test.nim
-  - verify/AI/dominator_tree_test.nim
   - verify/graph/dominator_tree_test.nim
   - verify/graph/dominator_tree_test.nim
+  - verify/AI/dominator_tree_test.nim
+  - verify/AI/dominator_tree_test.nim
 documentation_of: cplib/graph/dominator_tree.nim
 layout: document
 redirect_from:

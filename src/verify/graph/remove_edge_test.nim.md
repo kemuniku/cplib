@@ -83,8 +83,8 @@ data:
     \ == 0\necho \"Hello World\"\n"
   dependsOn:
   - cplib/graph/remove_edge.nim
-  - cplib/graph/graph.nim
   - cplib/graph/remove_edge.nim
+  - cplib/graph/graph.nim
   - cplib/graph/graph.nim
   isVerificationFile: true
   path: verify/graph/remove_edge_test.nim

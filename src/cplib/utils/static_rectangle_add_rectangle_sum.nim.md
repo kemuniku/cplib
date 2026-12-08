@@ -177,10 +177,10 @@ data:
   timestamp: '2026-09-27 22:49:59+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/static_rectangle_add_rectangle_sum_test.nim
-  - verify/AI/static_rectangle_add_rectangle_sum_test.nim
   - verify/utils/static_rectangle_add_rectangle_sum_test.nim
   - verify/utils/static_rectangle_add_rectangle_sum_test.nim
+  - verify/AI/static_rectangle_add_rectangle_sum_test.nim
+  - verify/AI/static_rectangle_add_rectangle_sum_test.nim
 documentation_of: cplib/utils/static_rectangle_add_rectangle_sum.nim
 layout: document
 redirect_from:

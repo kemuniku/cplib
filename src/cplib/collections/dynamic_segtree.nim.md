@@ -140,12 +140,12 @@ data:
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/dynamic_segtree_test.nim
-  - verify/AI/dynamic_segtree_test.nim
-  - verify/collections/segtree/dynamic_segtree_PARS_test.nim
-  - verify/collections/segtree/dynamic_segtree_PARS_test.nim
   - verify/utils/backwards_index_collections_test.nim
   - verify/utils/backwards_index_collections_test.nim
+  - verify/collections/segtree/dynamic_segtree_PARS_test.nim
+  - verify/collections/segtree/dynamic_segtree_PARS_test.nim
+  - verify/AI/dynamic_segtree_test.nim
+  - verify/AI/dynamic_segtree_test.nim
 documentation_of: cplib/collections/dynamic_segtree.nim
 layout: document
 redirect_from:

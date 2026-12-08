@@ -160,19 +160,19 @@ data:
     \n        self.prod(i, i + 1)\n"
   dependsOn:
   - cplib/utils/backwards_index.nim
-  - cplib/math/int128.nim
-  - cplib/math/int128.nim
   - cplib/utils/backwards_index.nim
+  - cplib/math/int128.nim
+  - cplib/math/int128.nim
   isVerificationFile: false
   path: cplib/collections/range_linear_add_range_min.nim
   requiredBy: []
   timestamp: '2026-11-13 04:38:30+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/range_linear_add_range_min_test.nim
-  - verify/AI/range_linear_add_range_min_test.nim
   - verify/collections/range_linear_add_range_min_test.nim
   - verify/collections/range_linear_add_range_min_test.nim
+  - verify/AI/range_linear_add_range_min_test.nim
+  - verify/AI/range_linear_add_range_min_test.nim
 documentation_of: cplib/collections/range_linear_add_range_min.nim
 layout: document
 redirect_from:

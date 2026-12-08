@@ -155,10 +155,10 @@ data:
   timestamp: '2026-10-05 12:14:47+00:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/implicit_bfs_test.nim
-  - verify/AI/implicit_bfs_test.nim
   - verify/utils/implicit_bfs_tree_diameter_test.nim
   - verify/utils/implicit_bfs_tree_diameter_test.nim
+  - verify/AI/implicit_bfs_test.nim
+  - verify/AI/implicit_bfs_test.nim
 documentation_of: cplib/utils/implicit_bfs.nim
 layout: document
 redirect_from:

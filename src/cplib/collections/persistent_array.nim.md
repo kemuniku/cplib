@@ -74,10 +74,10 @@ data:
   timestamp: '2026-10-01 01:56:00+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/persistent_array_test.nim
-  - verify/AI/persistent_array_test.nim
   - verify/collections/persistent_array_empty_test.nim
   - verify/collections/persistent_array_empty_test.nim
+  - verify/AI/persistent_array_test.nim
+  - verify/AI/persistent_array_test.nim
 documentation_of: cplib/collections/persistent_array.nim
 layout: document
 redirect_from:

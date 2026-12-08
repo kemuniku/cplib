@@ -577,22 +577,22 @@ data:
     \    when size > 0:\n            result = avxAny(unsafeAddr x.bits[0], size.csize_t)\
     \ != 0\n"
   dependsOn:
-  - cplib/collections/private/bitset_search_impl.nim
   - cplib/collections/private/bitset_avx2_impl.nim
+  - cplib/utils/backwards_index.nim
   - cplib/collections/private/bitset_avx2_impl.nim
+  - cplib/utils/backwards_index.nim
   - cplib/collections/private/bitset_search_impl.nim
-  - cplib/utils/backwards_index.nim
-  - cplib/utils/backwards_index.nim
+  - cplib/collections/private/bitset_search_impl.nim
   isVerificationFile: false
   path: cplib/collections/staticbitset_avx2.nim
   requiredBy: []
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/staticbitset_avx2_test.nim
-  - verify/AI/staticbitset_avx2_test.nim
   - verify/utils/backwards_index_simd_test.nim
   - verify/utils/backwards_index_simd_test.nim
+  - verify/AI/staticbitset_avx2_test.nim
+  - verify/AI/staticbitset_avx2_test.nim
 documentation_of: cplib/collections/staticbitset_avx2.nim
 layout: document
 redirect_from:

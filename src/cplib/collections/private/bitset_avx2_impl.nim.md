@@ -376,12 +376,12 @@ data:
   timestamp: '2026-09-13 04:30:30+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - verify/utils/backwards_index_simd_test.nim
+  - verify/utils/backwards_index_simd_test.nim
   - verify/AI/staticbitset_avx2_test.nim
   - verify/AI/staticbitset_avx2_test.nim
   - verify/AI/bitset_avx2_test.nim
   - verify/AI/bitset_avx2_test.nim
-  - verify/utils/backwards_index_simd_test.nim
-  - verify/utils/backwards_index_simd_test.nim
 documentation_of: cplib/collections/private/bitset_avx2_impl.nim
 layout: document
 redirect_from:

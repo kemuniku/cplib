@@ -72,15 +72,15 @@ data:
     '
   dependsOn:
   - cplib/geometry/base.nim
+  - cplib/geometry/minimum_enclosing_circle.nim
   - cplib/math/fractions.nim
+  - cplib/geometry/circle.nim
+  - cplib/math/fractions.nim
+  - cplib/geometry/circle.nim
+  - cplib/geometry/circle_integer_impl.nim
   - cplib/geometry/minimum_enclosing_circle.nim
-  - cplib/geometry/minimum_enclosing_circle.nim
+  - cplib/geometry/circle_integer_impl.nim
   - cplib/geometry/base.nim
-  - cplib/geometry/circle.nim
-  - cplib/math/fractions.nim
-  - cplib/geometry/circle.nim
-  - cplib/geometry/circle_integer_impl.nim
-  - cplib/geometry/circle_integer_impl.nim
   isVerificationFile: false
   path: verify/geometry/minimum_enclosing_circle_abc151f_test_.nim
   requiredBy: []

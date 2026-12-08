@@ -91,12 +91,12 @@ data:
   timestamp: '2026-10-27 08:51:05+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/rerooting_test.nim
-  - verify/AI/rerooting_test.nim
   - verify/tree/rerooting_test.nim
   - verify/tree/rerooting_test.nim
   - verify/tree/rerooting_distinct_types_test.nim
   - verify/tree/rerooting_distinct_types_test.nim
+  - verify/AI/rerooting_test.nim
+  - verify/AI/rerooting_test.nim
 documentation_of: cplib/tree/rerooting.nim
 layout: document
 redirect_from:

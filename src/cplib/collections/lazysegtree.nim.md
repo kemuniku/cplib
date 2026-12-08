@@ -213,10 +213,8 @@ data:
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/compressed_lazysegtree_test.nim
-  - verify/AI/compressed_lazysegtree_test.nim
-  - verify/AI/lazysegtree_test.nim
-  - verify/AI/lazysegtree_test.nim
+  - verify/utils/backwards_index_collections_test.nim
+  - verify/utils/backwards_index_collections_test.nim
   - verify/collections/lazysegtree/rangeaffinerangesum_test.nim
   - verify/collections/lazysegtree/rangeaffinerangesum_test.nim
   - verify/collections/lazysegtree/get_all_test.nim
@@ -225,8 +223,10 @@ data:
   - verify/collections/lazysegtree/binary_search_test.nim
   - verify/collections/lazysegtree/rangesetrangecomposite_test.nim
   - verify/collections/lazysegtree/rangesetrangecomposite_test.nim
-  - verify/utils/backwards_index_collections_test.nim
-  - verify/utils/backwards_index_collections_test.nim
+  - verify/AI/lazysegtree_test.nim
+  - verify/AI/lazysegtree_test.nim
+  - verify/AI/compressed_lazysegtree_test.nim
+  - verify/AI/compressed_lazysegtree_test.nim
 documentation_of: cplib/collections/lazysegtree.nim
 layout: document
 redirect_from:

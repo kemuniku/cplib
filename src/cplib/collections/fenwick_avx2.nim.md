@@ -160,14 +160,14 @@ data:
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/fenwick_tree_test.nim
-  - verify/AI/fenwick_tree_test.nim
-  - verify/AI/waveletmatrix_fenwick_test.nim
-  - verify/AI/waveletmatrix_fenwick_test.nim
-  - verify/collections/fenwick_tree_avx2_test.nim
-  - verify/collections/fenwick_tree_avx2_test.nim
   - verify/utils/backwards_index_simd_test.nim
   - verify/utils/backwards_index_simd_test.nim
+  - verify/collections/fenwick_tree_avx2_test.nim
+  - verify/collections/fenwick_tree_avx2_test.nim
+  - verify/AI/waveletmatrix_fenwick_test.nim
+  - verify/AI/waveletmatrix_fenwick_test.nim
+  - verify/AI/fenwick_tree_test.nim
+  - verify/AI/fenwick_tree_test.nim
 documentation_of: cplib/collections/fenwick_avx2.nim
 layout: document
 redirect_from:

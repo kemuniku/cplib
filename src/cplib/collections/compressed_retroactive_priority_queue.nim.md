@@ -158,10 +158,10 @@ data:
     \u306Epop\u306F0\u3068\u3057\u3066\u6271\u3044\u307E\u3059\u3002O(1)\u3002\n \
     \       self.queue.poppedSum\n"
   dependsOn:
-  - cplib/collections/compressed_coordinates_internal.nim
+  - cplib/collections/retroactive_priority_queue.nim
   - cplib/collections/compressed_coordinates_internal.nim
   - cplib/collections/retroactive_priority_queue.nim
-  - cplib/collections/retroactive_priority_queue.nim
+  - cplib/collections/compressed_coordinates_internal.nim
   isVerificationFile: false
   path: cplib/collections/compressed_retroactive_priority_queue.nim
   requiredBy:
@@ -170,12 +170,12 @@ data:
   timestamp: '2026-09-28 01:13:11+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - verify/collections/retroactive_priority_queue_test.nim
+  - verify/collections/retroactive_priority_queue_test.nim
   - verify/collections/retroactive_priority_queue_popped_sum_test.nim
   - verify/collections/retroactive_priority_queue_popped_sum_test.nim
   - verify/collections/retroactive_priority_queue_debug_test.nim
   - verify/collections/retroactive_priority_queue_debug_test.nim
-  - verify/collections/retroactive_priority_queue_test.nim
-  - verify/collections/retroactive_priority_queue_test.nim
 documentation_of: cplib/collections/compressed_retroactive_priority_queue.nim
 layout: document
 redirect_from:

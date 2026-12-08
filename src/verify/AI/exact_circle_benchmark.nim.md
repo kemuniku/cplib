@@ -52,11 +52,11 @@ data:
   - cplib/geometry/base.nim
   - cplib/math/fractions.nim
   - cplib/geometry/circle.nim
-  - cplib/geometry/base.nim
   - cplib/math/fractions.nim
   - cplib/geometry/circle.nim
   - cplib/geometry/circle_integer_impl.nim
   - cplib/geometry/circle_integer_impl.nim
+  - cplib/geometry/base.nim
   isVerificationFile: false
   path: verify/AI/exact_circle_benchmark.nim
   requiredBy: []

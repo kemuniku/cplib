@@ -550,8 +550,6 @@ data:
   timestamp: '2026-10-17 20:24:48+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/utils/game_terminal_test.nim
-  - verify/utils/game_terminal_test.nim
   - verify/utils/game_test.nim
   - verify/utils/game_test.nim
   - verify/utils/game_optimal_play_test.nim
@@ -560,6 +558,8 @@ data:
   - verify/utils/game_warning_test.nim
   - verify/utils/game_grundy_test.nim
   - verify/utils/game_grundy_test.nim
+  - verify/utils/game_terminal_test.nim
+  - verify/utils/game_terminal_test.nim
 documentation_of: cplib/utils/game.nim
 layout: document
 redirect_from:

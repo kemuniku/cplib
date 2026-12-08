@@ -164,16 +164,16 @@ data:
     \ i + 1, value)\n                    power *= p\n                    inc e\n \
     \               inc i\n        visit(n, 0, init(T, 1))\n        result = answer\n"
   dependsOn:
+  - cplib/modint/modint.nim
+  - cplib/math/isprime.nim
   - cplib/math/isqrt.nim
-  - cplib/modint/barrett_impl.nim
+  - cplib/modint/montgomery_impl.nim
+  - cplib/modint/modint.nim
   - cplib/math/isqrt.nim
   - cplib/modint/montgomery_impl.nim
   - cplib/modint/barrett_impl.nim
-  - cplib/modint/montgomery_impl.nim
+  - cplib/modint/barrett_impl.nim
   - cplib/math/isprime.nim
-  - cplib/modint/modint.nim
-  - cplib/math/isprime.nim
-  - cplib/modint/modint.nim
   isVerificationFile: false
   path: cplib/math/multiplicative_prefix_sum.nim
   requiredBy: []
@@ -182,10 +182,10 @@ data:
   verifiedWith:
   - verify/math/sum_of_multiplicative_function_test.nim
   - verify/math/sum_of_multiplicative_function_test.nim
-  - verify/AI/multiplicative_prefix_sum_test.nim
-  - verify/AI/multiplicative_prefix_sum_test.nim
   - verify/AI/multiplicative_prefix_sum_limit_test.nim
   - verify/AI/multiplicative_prefix_sum_limit_test.nim
+  - verify/AI/multiplicative_prefix_sum_test.nim
+  - verify/AI/multiplicative_prefix_sum_test.nim
 documentation_of: cplib/math/multiplicative_prefix_sum.nim
 layout: document
 redirect_from:

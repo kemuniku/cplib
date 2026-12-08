@@ -730,19 +730,19 @@ data:
     \        for digit in x.digits:\n            result = result !& hashes.hash(digit)\n\
     \        result = !$result\n"
   dependsOn:
-  - cplib/convolution/convolution.nim
+  - cplib/modint/modint.nim
+  - cplib/math/isprime.nim
   - cplib/math/inv_gcd.nim
-  - cplib/modint/barrett_impl.nim
-  - cplib/math/isqrt.nim
   - cplib/math/isqrt.nim
   - cplib/convolution/convolution.nim
   - cplib/modint/montgomery_impl.nim
-  - cplib/modint/barrett_impl.nim
+  - cplib/modint/modint.nim
+  - cplib/math/isqrt.nim
   - cplib/modint/montgomery_impl.nim
+  - cplib/modint/barrett_impl.nim
+  - cplib/convolution/convolution.nim
+  - cplib/modint/barrett_impl.nim
   - cplib/math/isprime.nim
-  - cplib/modint/modint.nim
-  - cplib/math/isprime.nim
-  - cplib/modint/modint.nim
   - cplib/math/inv_gcd.nim
   isVerificationFile: false
   path: cplib/math/bigint.nim
@@ -756,24 +756,24 @@ data:
   verifiedWith:
   - verify/math/bigint_bitops_unit_test.nim
   - verify/math/bigint_bitops_unit_test.nim
-  - verify/math/crt_test.nim
-  - verify/math/crt_test.nim
-  - verify/math/bigint_unit_test.nim
-  - verify/math/bigint_unit_test.nim
-  - verify/math/bigint_parse_unit_test.nim
-  - verify/math/bigint_parse_unit_test.nim
   - verify/math/addition_of_big_integers_test.nim
   - verify/math/addition_of_big_integers_test.nim
   - verify/math/division_of_big_integers_test.nim
   - verify/math/division_of_big_integers_test.nim
-  - verify/AI/circle_generic_type_test.nim
-  - verify/AI/circle_generic_type_test.nim
+  - verify/math/bigint_parse_unit_test.nim
+  - verify/math/bigint_parse_unit_test.nim
+  - verify/math/crt_test.nim
+  - verify/math/crt_test.nim
+  - verify/math/bigint_unit_test.nim
+  - verify/math/bigint_unit_test.nim
   - verify/AI/factoradic_test.nim
   - verify/AI/factoradic_test.nim
   - verify/AI/minimum_enclosing_circle_exact_test.nim
   - verify/AI/minimum_enclosing_circle_exact_test.nim
   - verify/AI/exact_circle_test.nim
   - verify/AI/exact_circle_test.nim
+  - verify/AI/circle_generic_type_test.nim
+  - verify/AI/circle_generic_type_test.nim
   - verify/AI/factoradic_signed_test.nim
   - verify/AI/factoradic_signed_test.nim
 documentation_of: cplib/math/bigint.nim

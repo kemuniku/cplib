@@ -118,11 +118,11 @@ data:
     \ = dijkstraRadixImpl(G, start, ZERO, INF, true, true, goal)\n        result.path\
     \ = prev.restore_shortest_path_from_prev(goal)\n        result.cost = costs[goal]\n"
   dependsOn:
+  - cplib/utils/constants.nim
   - cplib/graph/graph.nim
   - cplib/collections/radix_heap.nim
-  - cplib/utils/constants.nim
-  - cplib/graph/restore_shortest_path_from_prev.nim
   - cplib/graph/graph.nim
+  - cplib/graph/restore_shortest_path_from_prev.nim
   - cplib/utils/constants.nim
   - cplib/graph/restore_shortest_path_from_prev.nim
   - cplib/collections/radix_heap.nim
@@ -132,12 +132,12 @@ data:
   timestamp: '2026-10-27 08:51:05+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/dijkstra_radix_test.nim
-  - verify/AI/dijkstra_radix_test.nim
   - verify/graph/static/restore_dijkstra_radix_static_test.nim
   - verify/graph/static/restore_dijkstra_radix_static_test.nim
   - verify/graph/dynamic/restore_dijkstra_radix_test.nim
   - verify/graph/dynamic/restore_dijkstra_radix_test.nim
+  - verify/AI/dijkstra_radix_test.nim
+  - verify/AI/dijkstra_radix_test.nim
 documentation_of: cplib/graph/dijkstra_radix.nim
 layout: document
 redirect_from:

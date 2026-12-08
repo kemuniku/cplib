@@ -154,33 +154,33 @@ data:
     \ = minimum_enclosing_circle(large)\nfor p in large: doAssert enclosing.contains(p)\n\
     echo \"Hello World\"\n"
   dependsOn:
-  - cplib/math/inv_gcd.nim
-  - cplib/math/isqrt.nim
-  - cplib/geometry/base.nim
-  - cplib/math/isqrt.nim
-  - cplib/convolution/convolution.nim
   - cplib/geometry/minimum_enclosing_circle.nim
-  - cplib/modint/barrett_impl.nim
+  - cplib/math/fractions.nim
   - cplib/math/int128.nim
+  - cplib/math/fractions.nim
+  - cplib/math/bigint.nim
+  - cplib/convolution/convolution.nim
+  - cplib/convolution/convolution.nim
   - cplib/math/isprime.nim
   - cplib/geometry/base.nim
-  - cplib/math/fractions.nim
-  - cplib/geometry/circle.nim
-  - cplib/math/bigint.nim
-  - cplib/math/bigint.nim
-  - cplib/geometry/circle_integer_impl.nim
-  - cplib/convolution/convolution.nim
-  - cplib/modint/barrett_impl.nim
-  - cplib/geometry/minimum_enclosing_circle.nim
-  - cplib/geometry/circle.nim
-  - cplib/modint/montgomery_impl.nim
   - cplib/math/isprime.nim
-  - cplib/modint/modint.nim
   - cplib/math/inv_gcd.nim
-  - cplib/math/fractions.nim
+  - cplib/geometry/circle.nim
   - cplib/modint/montgomery_impl.nim
+  - cplib/math/isqrt.nim
+  - cplib/geometry/minimum_enclosing_circle.nim
   - cplib/geometry/circle_integer_impl.nim
+  - cplib/modint/barrett_impl.nim
+  - cplib/geometry/base.nim
+  - cplib/geometry/circle.nim
   - cplib/modint/modint.nim
+  - cplib/modint/montgomery_impl.nim
+  - cplib/math/inv_gcd.nim
+  - cplib/math/bigint.nim
+  - cplib/modint/modint.nim
+  - cplib/math/isqrt.nim
+  - cplib/geometry/circle_integer_impl.nim
+  - cplib/modint/barrett_impl.nim
   - cplib/math/int128.nim
   isVerificationFile: true
   path: verify/AI/minimum_enclosing_circle_exact_test.nim

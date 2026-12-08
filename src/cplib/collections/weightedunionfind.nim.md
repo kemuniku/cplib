@@ -72,12 +72,12 @@ data:
   timestamp: '2026-09-30 20:33:13+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/weightedunionfind_test.nim
-  - verify/AI/weightedunionfind_test.nim
   - verify/collections/weightedunionfind_assertions_off_test.nim
   - verify/collections/weightedunionfind_assertions_off_test.nim
   - verify/collections/WeightedUnionFind_test.nim
   - verify/collections/WeightedUnionFind_test.nim
+  - verify/AI/weightedunionfind_test.nim
+  - verify/AI/weightedunionfind_test.nim
 documentation_of: cplib/collections/weightedunionfind.nim
 layout: document
 redirect_from:

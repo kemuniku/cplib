@@ -112,10 +112,10 @@ data:
   timestamp: '2026-09-13 17:15:27+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/parallel_unionfind_test.nim
-  - verify/AI/parallel_unionfind_test.nim
   - verify/collections/parallel_unionfind_test.nim
   - verify/collections/parallel_unionfind_test.nim
+  - verify/AI/parallel_unionfind_test.nim
+  - verify/AI/parallel_unionfind_test.nim
 documentation_of: cplib/collections/parallel_unionfind.nim
 layout: document
 redirect_from:

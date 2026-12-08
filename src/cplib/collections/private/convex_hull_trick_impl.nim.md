@@ -106,10 +106,10 @@ data:
   isVerificationFile: false
   path: cplib/collections/private/convex_hull_trick_impl.nim
   requiredBy:
-  - cplib/collections/convex_hull_trick_monotone.nim
-  - cplib/collections/convex_hull_trick_monotone.nim
   - cplib/collections/convex_hull_trick_monotone_slope.nim
   - cplib/collections/convex_hull_trick_monotone_slope.nim
+  - cplib/collections/convex_hull_trick_monotone.nim
+  - cplib/collections/convex_hull_trick_monotone.nim
   - cplib/collections/convex_hull_trick.nim
   - cplib/collections/convex_hull_trick.nim
   timestamp: '2026-11-13 04:38:30+09:00'

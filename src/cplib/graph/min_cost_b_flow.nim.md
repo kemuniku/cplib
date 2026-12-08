@@ -163,10 +163,10 @@ data:
   timestamp: '2026-11-13 04:38:30+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/min_cost_b_flow_test.nim
-  - verify/AI/min_cost_b_flow_test.nim
   - verify/graph/min_cost_b_flow_test.nim
   - verify/graph/min_cost_b_flow_test.nim
+  - verify/AI/min_cost_b_flow_test.nim
+  - verify/AI/min_cost_b_flow_test.nim
 documentation_of: cplib/graph/min_cost_b_flow.nim
 layout: document
 redirect_from:

@@ -196,8 +196,8 @@ data:
   dependsOn:
   - cplib/geometry/base.nim
   - cplib/math/fractions.nim
-  - cplib/geometry/base.nim
   - cplib/math/fractions.nim
+  - cplib/geometry/base.nim
   isVerificationFile: false
   path: cplib/geometry/half_plane_intersection.nim
   requiredBy: []

@@ -113,14 +113,14 @@ data:
   timestamp: '2026-10-01 21:57:18+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/persistent_unionfind_random_test.nim
-  - verify/AI/persistent_unionfind_random_test.nim
+  - verify/collections/persistent_unionfind_test.nim
+  - verify/collections/persistent_unionfind_test.nim
   - verify/AI/persistent_unionfind_branch_boundary_test.nim
   - verify/AI/persistent_unionfind_branch_boundary_test.nim
   - verify/AI/persistent_unionfind_test.nim
   - verify/AI/persistent_unionfind_test.nim
-  - verify/collections/persistent_unionfind_test.nim
-  - verify/collections/persistent_unionfind_test.nim
+  - verify/AI/persistent_unionfind_random_test.nim
+  - verify/AI/persistent_unionfind_random_test.nim
 documentation_of: cplib/collections/persistent_unionfind.nim
 layout: document
 redirect_from:

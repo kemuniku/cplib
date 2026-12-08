@@ -159,10 +159,10 @@ data:
   timestamp: '2026-09-18 12:10:16+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/AI/dualsegtree_static_op_test.nim
-  - verify/AI/dualsegtree_static_op_test.nim
   - verify/collections/dualsegtree/rangeaffinepointget_static_op_test.nim
   - verify/collections/dualsegtree/rangeaffinepointget_static_op_test.nim
+  - verify/AI/dualsegtree_static_op_test.nim
+  - verify/AI/dualsegtree_static_op_test.nim
 documentation_of: cplib/collections/dualsegtree_static_op.nim
 layout: document
 redirect_from:
