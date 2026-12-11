@@ -1,5 +1,5 @@
-when not declared CPLIB_UTILS_ANNEALER:
-    const CPLIB_UTILS_ANNEALER* = 1
+when not declared CPLIB_HEURISTIC_ANNEALER:
+    const CPLIB_HEURISTIC_ANNEALER* = 1
     import math, random
 
     type Annealer* = object

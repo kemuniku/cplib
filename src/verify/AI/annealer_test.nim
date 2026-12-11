@@ -1,7 +1,7 @@
 # verification-helper: PROBLEM https://onlinejudge.u-aizu.ac.jp/problems/ITP1_1_A
 
 import math, random
-import cplib/utils/annealer
+import cplib/heuristic/annealer
 
 block:
     var sa = initAnnealer(16.0, 1.0)
